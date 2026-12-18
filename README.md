@@ -2,9 +2,9 @@
 
 <div align="center">
 
-## 👨‍💻 Desenvolvedor em evolução
+## ☁️ Backend • Automação • Infraestrutura
 
-**Backend • APIs • Integrações • TypeScript • Node.js • JavaScript**
+**APIs • Integrações • Docker • Linux • Node.js • TypeScript • rumo a Cloud**
 
 </div>
 
@@ -12,13 +12,13 @@
 
 ## 🚀 Sobre mim
 
-Sou **Arthur Jaeger**, estudante de **Sistemas de Informação** e desenvolvedor em evolução.
+Sou **Arthur Jaeger**, estudante de **Sistemas de Informação** e desenvolvedor focado em **backend, automação e infraestrutura**.
 
-Atualmente estou direcionando meus estudos para **Backend**, principalmente na criação de **APIs, integrações entre sistemas, bancos de dados e automações**.
+No dia a dia trabalho com **APIs, integrações entre sistemas, webhooks, filas e automações** que rodam em produção, além de cuidar do que fica por trás delas: servidores Linux, Docker, Nginx, deploy e segurança.
 
-Também tenho experiência com desenvolvimento Front-end e suporte técnico, o que me ajuda a entender os projetos de forma mais completa e principalmente a **investigar e resolver problemas**.
+Meu objetivo é seguir para **Infraestrutura e Cloud**: automatizar ambientes, colocar aplicações no ar de forma confiável e entender o caminho completo, do código até o servidor.
 
-Gosto de aprender construindo projetos reais e entender como as coisas funcionam por trás da aplicação.
+Venho também de Front-end e suporte técnico, o que me deu um olhar prático para **investigar e resolver problemas** de ponta a ponta.
 
 ---
 
@@ -30,10 +30,12 @@ Gosto de aprender construindo projetos reais e entender como as coisas funcionam
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" title="Node.js"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="45" title="Express"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" title="PostgreSQL"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" title="React"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="45" title="Redis"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" title="Docker"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" title="Postman"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" title="Linux"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="45" title="Nginx"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" title="React"/>
 
 </div>
 
@@ -41,18 +43,20 @@ Gosto de aprender construindo projetos reais e entender como as coisas funcionam
 
 ## 🎯 Atualmente focado em
 
-* Desenvolvimento de **APIs REST**
-* **Node.js + TypeScript**
-* PostgreSQL e integração com bancos de dados
-* Integrações com serviços externos
-* Autenticação e sistemas de usuários
-* APIs de terceiros e webhooks
-* Docker e deploy
-* Arquitetura e boas práticas de backend
+* **Automação e integrações**: n8n, webhooks, filas (RabbitMQ) e APIs de terceiros
+* **APIs REST** com Node.js + TypeScript e PostgreSQL
+* **Infraestrutura**: Linux, Docker / Docker Compose, Nginx, deploy e hardening
+* **Cloud e DevOps**: AWS, Terraform e CI/CD com GitHub Actions (em estudo)
+* Observabilidade e boas práticas de backend
 
 ---
 
 ## 💻 Projetos
+
+### ⚡ Spark · plataforma web do servidor SparkMC · em produção
+Site, loja e painel administrativo de um servidor de Minecraft, desenvolvidos e mantidos por mim (código privado da organização).
+API em **Node.js/Express** com pagamentos via **Stripe** (webhook idempotente), login com **Discord OAuth2**, painel com contas individuais e **2FA**, upload de mídia e integração com o servidor do jogo. Deploy em VPS Linux atrás de **Nginx**, com auditoria de segurança e **43 testes automatizados** simulando ataques.
+`Node.js` `Express` `React` `TypeScript` `Stripe` `JWT` `Nginx` `Linux`
 
 ### 🎮 [Hyris Web](https://github.com/ArthurJaeger04/Hyris-Web) · em produção
 Plataforma full stack integrada à infraestrutura de um servidor multiplayer: status em tempo real, leaderboards, loja com **Stripe** (produtos aplicados automaticamente após o pagamento), dashboard administrativo e sistema de moderação com métricas da equipe.
@@ -63,7 +67,7 @@ Ambiente de automação self-hosted com **Docker Compose**: n8n + PostgreSQL + R
 `Docker` `n8n` `PostgreSQL` `Redis` `RabbitMQ` `Webhooks`
 
 ### 🍬 [Belart Doceria](https://github.com/ArthurJaeger04/BelartDoceria)
-Catálogo digital responsivo para um negócio real de doces: carrinho com preços por faixa de quantidade e geração automática do pedido para o WhatsApp.
+Catálogo digital responsivo para um negócio real de doces: carrinho com preços por faixa de quantidade e geração automática do pedido para o WhatsApp. · [belartdoceria.vercel.app](https://belartdoceria.vercel.app)
 `React` `TypeScript` `Vite`
 
 > Também atuo em projetos privados de CRM, integrações e automações de atendimento via WhatsApp.
@@ -88,7 +92,7 @@ Catálogo digital responsivo para um negócio real de doces: carrinho com preço
 
 <div align="center">
 
-### ⚙️ Construindo, integrando e aprendendo todos os dias.
+### ⚙️ Automatizando, integrando e colocando no ar todos os dias.
 
 </div>
 
