@@ -46,7 +46,7 @@ Venho também de Front-end e suporte técnico, o que me deu um olhar prático pa
 * **Automação e integrações**: n8n, webhooks, filas (RabbitMQ) e APIs de terceiros
 * **APIs REST** com Node.js + TypeScript e PostgreSQL
 * **Infraestrutura**: Linux, Docker / Docker Compose, Nginx, deploy e hardening
-* **Cloud e DevOps**: AWS, Terraform e CI/CD com GitHub Actions (em estudo)
+* **Cloud e DevOps**: AWS (Lambda, DynamoDB, API Gateway), Terraform e CI/CD com GitHub Actions
 * Observabilidade e boas práticas de backend
 
 ---
@@ -57,6 +57,10 @@ Venho também de Front-end e suporte técnico, o que me deu um olhar prático pa
 Site, loja e painel administrativo de um servidor de Minecraft, desenvolvidos e mantidos por mim (código privado da organização).
 API em **Node.js/Express** com pagamentos via **Stripe** (webhook idempotente), login com **Discord OAuth2**, painel com contas individuais e **2FA**, upload de mídia e integração com o servidor do jogo. Deploy em VPS Linux atrás de **Nginx**, com auditoria de segurança e **43 testes automatizados** simulando ataques.
 `Node.js` `Express` `React` `TypeScript` `Stripe` `JWT` `Nginx` `Linux`
+
+### ☁️ Uptime Monitor · rodando na AWS · [dashboard ao vivo](https://xuzrov0i5f.execute-api.sa-east-1.amazonaws.com/)
+Monitor de disponibilidade **serverless** que checa sites a cada 5 minutos, classifica cada falha (código HTTP, timeout, DNS, SSL, conexão recusada), agrupa as quedas com duração e **avisa por e-mail** quando um site cai ou volta. Toda a infraestrutura é código em **Terraform**, com permissões IAM de menor privilégio, CI no **GitHub Actions** e custo de centavos por mês.
+`AWS Lambda` `DynamoDB` `EventBridge` `API Gateway` `SNS` `CloudWatch` `Terraform` `GitHub Actions` `Node.js` `TypeScript`
 
 ### 🎮 [Hyris Web](https://github.com/ArthurJaeger04/Hyris-Web) · em produção
 Plataforma full stack integrada à infraestrutura de um servidor multiplayer: status em tempo real, leaderboards, loja com **Stripe** (produtos aplicados automaticamente após o pagamento), dashboard administrativo e sistema de moderação com métricas da equipe.
