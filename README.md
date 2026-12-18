@@ -54,7 +54,19 @@ Gosto de aprender construindo projetos reais e entender como as coisas funcionam
 
 ## 💻 Projetos
 
-Tenho desenvolvido projetos próprios envolvendo **dashboards, sistemas web, APIs, bancos de dados e integrações externas**, buscando sempre transformar ideias em sistemas funcionais.
+### 🎮 [Hyris Web](https://github.com/ArthurJaeger04/Hyris-Web) · em produção
+Plataforma full stack integrada à infraestrutura de um servidor multiplayer: status em tempo real, leaderboards, loja com **Stripe** (produtos aplicados automaticamente após o pagamento), dashboard administrativo e sistema de moderação com métricas da equipe.
+`Node.js` `TypeScript` `React` `PostgreSQL` `Stripe API` `REST` · +2.000 punições registradas · +20 membros da equipe usando no dia a dia · [hyris.com.br](https://hyris.com.br)
+
+### ⚙️ [n8n Stack Self-hosted](https://github.com/ArthurJaeger04/n8n-stack-selfhosted)
+Ambiente de automação self-hosted com **Docker Compose**: n8n + PostgreSQL + Redis + RabbitMQ atrás de reverse proxy, com healthchecks e volumes persistentes. Inclui um pipeline de eventos com validação no webhook, deduplicação em 60s via Redis, fila de erro separada e persistência no Postgres.
+`Docker` `n8n` `PostgreSQL` `Redis` `RabbitMQ` `Webhooks`
+
+### 🍬 [Belart Doceria](https://github.com/ArthurJaeger04/BelartDoceria)
+Catálogo digital responsivo para um negócio real de doces: carrinho com preços por faixa de quantidade e geração automática do pedido para o WhatsApp.
+`React` `TypeScript` `Vite`
+
+> Também atuo em projetos privados de CRM, integrações e automações de atendimento via WhatsApp.
 
 ---
 
